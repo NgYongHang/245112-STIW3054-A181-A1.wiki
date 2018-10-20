@@ -6,13 +6,13 @@ You are required to develop a small system using MAVEN and Java programming lang
 2. Convert/write the data from the table to a new MS Excel file.
 
 ### Output from code
-![](https://github.com/NgYongHang/245112-STIW3054-A181-A1/blob/master/Capture1.PNG)
+![](https://github.com/NgYongHang/245112-STIW3054-A181-A1/blob/master/Output.PNG)
 
 ### Excel output
-![](https://github.com/NgYongHang/245112-STIW3054-A181-A1/blob/master/Capture2.PNG)
+![](https://github.com/NgYongHang/245112-STIW3054-A181-A1/blob/master/Excel.PNG)
 
 ### Class Diagram
-
+![](https://github.com/NgYongHang/245112-STIW3054-A181-A1/blob/master/Class%20Diagram.png)
 ### Presentation(Youtube)
 * 
 

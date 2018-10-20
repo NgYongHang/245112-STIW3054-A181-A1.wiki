@@ -12,7 +12,8 @@ You are required to develop a small system using MAVEN and Java programming lang
 ![](https://github.com/NgYongHang/245112-STIW3054-A181-A1/blob/master/Excel.PNG)
 
 ### Class Diagram
-![](https://github.com/NgYongHang/245112-STIW3054-A181-A1/blob/master/Class%20Diagram.png)
+![](https://github.com/NgYongHang/245112-STIW3054-A181-A1/blob/master/ClassDiagram.png)
+
 ### Presentation(Youtube)
 * 
 
